@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "5adbdfab",
+      "name": "linda",
+      "created_at": "2026-12-17T17:16:39.273798",
+      "email": "linda@gmail.com",
+      "role": "member"
+    }
+  ],
+  "projects": [
+    {
+      "id": "f56ccb9f",
+      "name": "Cli task",
+      "created_at": "2026-12-17T17:17:04.437757",
+      "description": "",
+      "owner": "Linda",
+      "tasks": [
+        {
+          "id": "cd442c70",
+          "name": "finish cli",
+          "created_at": "2026-12-17T17:18:25.718204",
+          "title": "finish cli",
+          "description": "",
+          "status": "pending",
+          "priority": "medium",
+          "due_date": null,
+          "assignee": null
+        }
+      ]
+    }
+  ]
+}
